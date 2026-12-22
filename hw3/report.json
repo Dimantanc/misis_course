@@ -1,0 +1,109 @@
+{
+  "levels": {
+    "DEBUG": 492,
+    "INFO": 948,
+    "WARNING": 228,
+    "ERROR": 35,
+    "CRITICAL": 5
+  },
+  "errors_by_hour_msk": {
+    "00": 0,
+    "01": 2,
+    "02": 0,
+    "03": 2,
+    "04": 17,
+    "05": 1,
+    "06": 0,
+    "07": 1,
+    "08": 2,
+    "09": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 2,
+    "14": 2,
+    "15": 1,
+    "16": 0,
+    "17": 1,
+    "18": 1,
+    "19": 0,
+    "20": 0,
+    "21": 2,
+    "22": 1,
+    "23": 0
+  },
+  "top_errors": [
+    [
+      "Пользователь <N> не найден",
+      10
+    ],
+    [
+      "Job <N> crashed with exit code <N>",
+      7
+    ],
+    [
+      "Backup from <N>-<N>-<N> failed",
+      4
+    ],
+    [
+      "Timeout after <N> ms for user <N>",
+      4
+    ],
+    [
+      "Upstream returned HTTP <N>",
+      3
+    ]
+  ],
+  "longest_gap": {
+    "start": "2026-10-25T04:09:43+03:00",
+    "end": "2026-10-25T04:41:13+03:00",
+    "seconds": 1890
+  },
+  "bad_lines": [
+    {
+      "file": "api.log",
+      "line_no": 269,
+      "reason": "day is out of range for month"
+    },
+    {
+      "file": "api.log",
+      "line_no": 295,
+      "reason": "Неизвестный уровень: WARNIN2026-10-25 08:26:10+09:00"
+    },
+    {
+      "file": "billing.log",
+      "line_no": 15,
+      "reason": "Неизвестный уровень: Warn"
+    },
+    {
+      "file": "billing.log",
+      "line_no": 169,
+      "reason": "Неверный формат строки"
+    },
+    {
+      "file": "cdn.log",
+      "line_no": 64,
+      "reason": "Неверный формат строки"
+    },
+    {
+      "file": "cdn.log",
+      "line_no": 108,
+      "reason": "Неизвестный уровень: CRIT"
+    },
+    {
+      "file": "orders.log",
+      "line_no": 16,
+      "reason": "Неизвестный уровень: Error"
+    },
+    {
+      "file": "orders.log",
+      "line_no": 180,
+      "reason": "minute must be in 0..59"
+    },
+    {
+      "file": "orders.log",
+      "line_no": 355,
+      "reason": "day is out of range for month"
+    }
+  ]
+}

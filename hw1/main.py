@@ -87,6 +87,9 @@ def print_calendar(year, month):
             
     print()
 year = int(input("Введите год: "))
+if year < 0:
+    print("Год не может быть отрицательным")
+    raise SystemExit
 
 if is_leap(year):
     print("Год високосный")
