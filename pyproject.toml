@@ -1,0 +1,19 @@
+[project]
+name = "misis-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Dmitry Vasilenko", email = "d.v.19032005@yandex.ru" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "tzdata>=2026.6",
+]
+
+[project.scripts]
+misis-course = "misis_course:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
