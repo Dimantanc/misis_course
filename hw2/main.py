@@ -61,7 +61,7 @@ def get_participants(text):
     
 def parse_line(line):
     amount_pattern = r"\d+(?:\s\d{3})*(?:[.,]\d{1,2})?"
-    currency = r"(?:руб\.?|р\.?|₽)"
+    currency = r"(?:руб\.?|р\.?|₽)?"
     
     match = re.fullmatch(
         rf"(\w+):\s*(.*?)\s+({amount_pattern})\s*{currency},\s*(.+)",
